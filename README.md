@@ -90,8 +90,8 @@ I chose the balanced random forest because it gives nearly the same high recall 
 
 ## Files
 
-- `[your-notebook-name].ipynb`: the full analysis, runs top to bottom
-- `online_shoppers_intention.csv`: the data (or a link to the UCI page)
+- Online_shoppers_purchase_prediction.ipynb`: the full analysis, runs top to bottom
+- `online_shoppers_intention.csv`: the data (https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset)
 
 ## What I learned
 
